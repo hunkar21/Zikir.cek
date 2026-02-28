@@ -1,0 +1,2 @@
+# Zikir.cek
+Zikir uygulaması 
